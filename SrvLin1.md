@@ -16,3 +16,31 @@ Restart
 ```
 sudo systemctl restart ntp
 ```
+
+Check if Working
+
+```
+david@debian:~$ sudo systemctl status ntp
+● ntpsec.service - Network Time Service
+     Loaded: loaded (/lib/systemd/system/ntpsec.service; enabled; preset: enabled)
+     Active: active (running) since Thu 2023-11-23 11:42:39 CET; 53s ago
+       Docs: man:ntpd(8)
+    Process: 524 ExecStart=/usr/libexec/ntpsec/ntp-systemd-wrapper (code=exited, status=0/SUC>
+   Main PID: 542 (ntpd)
+      Tasks: 1 (limit: 2265)
+     Memory: 12.3M
+        CPU: 68ms
+     CGroup: /system.slice/ntpsec.service
+             └─542 /usr/sbin/ntpd -p /run/ntpd.pid -c /etc/ntpsec/ntp.conf -g -N -u ntpsec:nt>
+
+Nov 23 11:42:42 debian ntpd[542]: IO: Listen normally on 5 ens33 10.10.10.131:123
+Nov 23 11:42:42 debian ntpd[542]: IO: Listen normally on 6 ens33 [fe80::20c:29ff:fe17:a52e%2]>
+Nov 23 11:42:42 debian ntpd[542]: IO: new interface(s) found: waking up resolver
+Nov 23 11:42:42 debian ntpd[542]: DNS: dns_probe: 0.ch.pool.ntp.org, cast_flags:8, flags:1
+Nov 23 11:42:42 debian ntpd[542]: DNS: dns_check: processing 0.ch.pool.ntp.org, 8, 1
+Nov 23 11:42:42 debian ntpd[542]: DNS: Pool skipping: 81.94.123.17
+Nov 23 11:42:42 debian ntpd[542]: DNS: Pool skipping: 109.233.182.116
+Nov 23 11:42:42 debian ntpd[542]: DNS: Pool skipping: 82.197.188.130
+Nov 23 11:42:42 debian ntpd[542]: DNS: Pool skipping: 217.147.208.1
+Nov 23 11:42:42 debian ntpd[542]: DNS: dns_take_status: 0.ch.pool.ntp.org=>good, 8
+```
