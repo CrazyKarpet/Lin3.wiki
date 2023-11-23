@@ -26,6 +26,4 @@ nano /etc/ntp.conf
 
 systemctl start ntpd
 systemctl enable ntpd
-
-
 ```
