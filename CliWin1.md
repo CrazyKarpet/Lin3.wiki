@@ -27,3 +27,24 @@ w32tm /config /update
 Check result
 ```
 w32tm.exe /query /status /verbose
+```
+```
+C:\Users\Administrateur>w32tm.exe /query /status /verbose
+Indicateur de dérive : 0(Aucun avertissement)
+Couche : 3 (Référence secondaire, synchronisée par (S)NTP)
+Précision : -23 (119.209ns par battement)
+Délai de racine : 0.0277857s
+Dispersion de racine : 7.7946618s
+ID de référence : 0x0A0A0A83 (IP de la source :  10.10.10.131)
+Heure de la dernière synchronisation réussie : 23.11.2023 11:38:15
+Source : 10.10.10.131
+Intervalle d’interrogation : 10 (1024s)
+
+Décalage de phase : -0.0038912s
+Fréquence d’horloge : 0.0156250s
+Ordinateur d’état : 2 (Synchroniser)
+Indicateur de source de temps : 0 (Aucun)
+Rôle de serveur : 0 (Aucun)
+Erreur lors de la dernière synchronisation : 0 (La commande s’est terminée correctement.)
+Durée écoulée depuis l’heure de la dernière synchronisation réussie : 42.9457789s
+```
