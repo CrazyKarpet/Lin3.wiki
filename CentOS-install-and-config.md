@@ -1,4 +1,4 @@
-```conf
+```bash
 sudo dhclient
 sudo dhclient -r
 
