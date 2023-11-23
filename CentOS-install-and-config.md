@@ -16,13 +16,11 @@ GATEWAY=192.168.1.1
 DNS=192.168.1.1
 
 yum -y install openssh-server openssh-clients
-
-
 yum install ntp
 
 nano /etc/ntp.conf 
 
-  server 192.168.1.162
+_add  server 192.168.1.162_
 
 systemctl start ntpd
 systemctl enable ntpd
