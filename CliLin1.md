@@ -8,6 +8,7 @@ Get infos
 ```
 timedatectl
 timedatectl show-timesync
+sudo timedatectl set-timezone Zurich/Europe
 ```
 
 Config file `/etc/systemd/timesyncd.conf`
