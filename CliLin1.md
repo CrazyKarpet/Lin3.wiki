@@ -1,3 +1,21 @@
+## CentOS config
+
+```
+TYPE=Ethernet
+PROXY_METHOD=none
+BROWSER_ONLY=no
+BOOTPROTO=static
+DEFROUTE=yes
+NAME=eth0
+UUID=5dfb2e42-dde5-4a61-b703-456a5ec5779c
+DEVICE=eth0
+ONBOOT=yes
+IPADDR=192.168.1.163
+NETMASK=255.255.255.0
+GATEWAY=192.168.1.1
+DNS=192.168.1.1
+```
+
 timesyncd
 Status of the service
 ```
