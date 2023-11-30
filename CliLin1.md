@@ -18,14 +18,22 @@ DNS=192.168.1.1
 yum -y install openssh-server openssh-clients
 yum install ntp
 ```
-## NTPsec
-/etc/ntp.conf
+## Chrony
+/etc/chrony.conf
 ``` 
-server 192.168.1.162
+server 192.168.1.162 iburst prefer
 ```
+### Chrony debug
+$ chronyc sources
 ```
-systemctl start ntpd
-systemctl enable ntpd
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+^* 192.168.1.13 62               4   6    17    22    +28us[  +26us] +/-   27ms
+```
+
+```
+systemctl start chronyd
+systemctl enable chronyd
 ```
 ## Timesyncd
 
