@@ -21,7 +21,7 @@ yum install ntp
 /etc/ntp.conf
 ``` 
 server 192.168.1.162
-``
+```
 
 ```
 systemctl start ntpd
