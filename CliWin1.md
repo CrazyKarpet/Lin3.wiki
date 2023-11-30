@@ -16,7 +16,7 @@ Set-TimeZone -Name "W. Europe Standard Time" -Passthru
 ```
 ## NTP
 ```powershell
-w32tm /config /syncfromflags:manual /manualpeerlist:"192.168.100.10 0.ch.pool.ntp.org 1.ch.pool.ntp.org 2.ch.pool.ntp.org"
+w32tm /config /syncfromflags:manual /manualpeerlist:"192.168.1.161 0.ch.pool.ntp.org 1.ch.pool.ntp.org 2.ch.pool.ntp.org"
 ```
 
 Update config
