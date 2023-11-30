@@ -37,12 +37,8 @@ systemctl enable chronyd
 ```
 ## Timesyncd
 
-Status of the service
-```
-sudo systemctl status systemd-timesyncd
-```
 
-Get infos
+Update region
 ```
 timedatectl
 timedatectl list-timezones
