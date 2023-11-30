@@ -18,17 +18,18 @@ DNS=192.168.1.1
 yum -y install openssh-server openssh-clients
 yum install ntp
 ```
+## NTPsec
 /etc/ntp.conf
 ``` 
 server 192.168.1.162
 ```
-
 ```
 systemctl start ntpd
 systemctl enable ntpd
 
-timesyncd
 ```
+## Timesyncd
+
 Status of the service
 ```
 sudo systemctl status systemd-timesyncd
