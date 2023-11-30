@@ -49,17 +49,6 @@ timedatectl list-timezones
 timedatectl set-timezone Europe/Zurich
 ```
 
-Config file `/etc/systemd/timesyncd.conf`
-```
-[Time]
-NTP=192.168.100.10
-FallbackNTP=192.168.100.20
-#RootDistanceMaxSec=5
-#PollIntervalMinSec=32
-#PollIntervalMaxSec=2048
-#ConnectionRetrySec=30
-#SaveIntervalSec=60
-```
 
 >Get all time zone
 >https://www.ntppool.org/zone/ch
