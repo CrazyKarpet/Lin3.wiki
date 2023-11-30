@@ -22,11 +22,18 @@ w32tm /config /syncfromflags:manual /manualpeerlist:"192.168.1.162 0.ch.pool.ntp
 Update config
 ```
 w32tm /config /update
+w32tm /resync /nowait
+w32tm /resync
+w32tm /resync /rediscover
+net stop w32time
+net start w32time
 ```
 
 Check result
 ```
 w32tm.exe /query /status /verbose
+w32tm /query /peers
+w32tm /peers
 ```
 ```
 C:\Users\Administrateur>w32tm.exe /query /status /verbose
