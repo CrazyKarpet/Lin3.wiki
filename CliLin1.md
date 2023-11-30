@@ -18,8 +18,10 @@ DNS=192.168.1.1
 yum -y install openssh-server openssh-clients
 yum install ntp
 ```
-/etc/ntp.conf 
-_add  server 192.168.1.162_
+/etc/ntp.conf
+``` 
+server 192.168.1.162
+``
 
 ```
 systemctl start ntpd
