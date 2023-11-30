@@ -26,7 +26,6 @@ server 192.168.1.162
 ```
 systemctl start ntpd
 systemctl enable ntpd
-
 ```
 ## Timesyncd
 
