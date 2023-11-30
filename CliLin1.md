@@ -37,8 +37,8 @@ sudo systemctl status systemd-timesyncd
 Get infos
 ```
 timedatectl
-timedatectl show-timesync
-sudo timedatectl set-timezone Zurich/Europe
+timedatectl list-timezones
+timedatectl set-timezone Europe/Zurich
 ```
 
 Config file `/etc/systemd/timesyncd.conf`
