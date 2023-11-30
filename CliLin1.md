@@ -1,5 +1,5 @@
 ## CentOS config
-
+/etc/sysconfig/network-scripts/ifcfg-eth0
 ```
 TYPE=Ethernet
 PROXY_METHOD=none
