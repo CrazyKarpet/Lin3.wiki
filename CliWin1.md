@@ -31,7 +31,7 @@ net start w32time
 
 Check result
 ```
-w32tm.exe /query /status /verbose
+w32tm /query /status /verbose
 w32tm /query /peers
 w32tm /peers
 ```
