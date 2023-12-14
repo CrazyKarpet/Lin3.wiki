@@ -74,3 +74,7 @@ yum -y install krb5-server krb5-libs
 ```
 kdb5_util create -s
 ```
+```
+
+```
+With password : Pa$$w0rd
