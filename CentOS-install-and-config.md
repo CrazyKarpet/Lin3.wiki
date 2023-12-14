@@ -25,3 +25,7 @@ _add  server 192.168.1.162_
 systemctl start ntpd
 systemctl enable ntpd
 ```
+Set a new hostname
+```
+hostnamectl set-hostname KDC01.crazy.local
+```
