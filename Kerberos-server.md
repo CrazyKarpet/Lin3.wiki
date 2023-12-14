@@ -71,3 +71,7 @@ al des-cbc-crc:v4 des-cbc-crc:afs3
 ```less
 */admin@CRAZY.LOCAL *
 ```
+## Create Database
+```
+kdb5_util create -s
+```
