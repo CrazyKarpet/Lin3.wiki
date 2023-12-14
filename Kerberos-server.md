@@ -66,3 +66,8 @@ al des-cbc-crc:v4 des-cbc-crc:afs3
   dict_file = /usr/dict/words                                                   
  }
 ```
+## ACL
+`/var/kerberos/krb5kdc/kadm5.acl`
+```less
+*/admin@CRAZY.LOCAL *
+```
