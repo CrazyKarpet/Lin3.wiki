@@ -83,4 +83,4 @@ It is important that you NOT FORGET this password.
 Enter KDC database master key: 
 Re-enter KDC database master key to verify:
 ```
-With password : Pa$$w0rd`
+With password : `Pa$$w0rd`
