@@ -46,3 +46,23 @@ yum -y install krb5-server krb5-libs
  forwardable = true
  krb4_convert = false
 ```
+`/var/kerberos/krb5kdc/kdc.conf`
+```
+[kdcdefaults]                                                                   
+ kdc_ports = 88                                                                 
+ acl_file = /var/kerberos/krb5kdc/kadm5.acl                                     
+ dict_file = /usr/dict/words                                                    
+ admin_keytab = /var/kerberos/krb5kdc/kadm5.keytab                              
+                                                                                
+[realms]                                                                        
+ CRAZY.LOCAL = {                                                              
+  master_key_type = des-cbc-crc                                                 
+  database_name = /var/kerberos/krb5kdc/principal                               
+  admin_keytab = /var/kerberos/krb5kdc/kadm5.keytab                             
+  supported_enctypes = des-cbc-crc:normal des3-cbc-raw:normal des3-cbc-sha1:norm
+al des-cbc-crc:v4 des-cbc-crc:afs3                                              
+  kadmind_port = 749                                                            
+  acl_file = /var/kerberos/krb5kdc/kadm5.acl                                    
+  dict_file = /usr/dict/words                                                   
+ }
+```
