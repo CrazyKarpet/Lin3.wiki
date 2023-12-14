@@ -10,7 +10,7 @@ Admin principal: centos/admin
 
 ## Install kerberos-kdc
 ```
-sudo apt install krb5-kdc krb5-admin-server
+yum -y install krb5-server krb5-libs
 ```
 
 ## Create the new realm
