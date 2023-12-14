@@ -47,7 +47,7 @@ yum -y install krb5-server krb5-libs
  krb4_convert = false
 ```
 `/var/kerberos/krb5kdc/kdc.conf`
-```
+```less
 [kdcdefaults]                                                                   
  kdc_ports = 88                                                                 
  acl_file = /var/kerberos/krb5kdc/kadm5.acl                                     
