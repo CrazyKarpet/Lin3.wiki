@@ -59,8 +59,7 @@ yum -y install krb5-server krb5-libs
   master_key_type = des-cbc-crc                                                 
   database_name = /var/kerberos/krb5kdc/principal                               
   admin_keytab = /var/kerberos/krb5kdc/kadm5.keytab                             
-  supported_enctypes = des-cbc-crc:normal des3-cbc-raw:normal des3-cbc-sha1:norm
-al des-cbc-crc:v4 des-cbc-crc:afs3                                              
+  supported_enctypes = des-cbc-crc:normal des3-cbc-raw:normal des3-cbc-sha1:normal des-cbc-crc:v4 des-cbc-crc:afs3                                              
   kadmind_port = 749                                                            
   acl_file = /var/kerberos/krb5kdc/kadm5.acl                                    
   dict_file = /usr/dict/words                                                   
