@@ -75,6 +75,12 @@ yum -y install krb5-server krb5-libs
 kdb5_util create -s
 ```
 ```
-
+Loading random data
+Initializing database '/var/kerberos/krb5kdc/principal' for realm 'CRAZY.LOCAL',
+master key name 'K/M@CRAZY.LOCAL'
+You will be prompted for the database Master Password.
+It is important that you NOT FORGET this password.
+Enter KDC database master key: 
+Re-enter KDC database master key to verify:
 ```
-With password : Pa$$w0rd
+With password : Pa$$w0rd`
