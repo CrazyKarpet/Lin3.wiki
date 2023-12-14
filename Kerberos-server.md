@@ -27,9 +27,9 @@ yum -y install krb5-server krb5-libs
                                            
 [realms]                                   
  CRAZY.LOCAL = {                         
-  kdc = KDC01.CRAZY.LOCAL:88           
-  admin_server = KDC01.CRAZY.LOCAL:749 
-  default_domain = CRAZY.LOCAL           
+  kdc = kdc01.crazy.local:88           
+  admin_server = kdc01.crazy.local:749 
+  default_domain = crazy.local           
  }                                         
                                            
 [domain_realm]                             
