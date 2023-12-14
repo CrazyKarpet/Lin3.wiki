@@ -14,8 +14,8 @@ yum -y install krb5-server krb5-libs
 ```
 
 ## Create the new realm
+`cat /etc/krb5.conf`
 ```less
- cat /etc/krb5.conf
 [logging]                                  
  default = FILE:/var/log/krb5libs.log      
  kdc = FILE:/var/log/krb5kdc.log           
