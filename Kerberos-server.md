@@ -84,3 +84,9 @@ Enter KDC database master key:
 Re-enter KDC database master key to verify:
 ```
 With password : `Pa$$w0rd`
+
+## Start service
+```
+systemctl start krb5kdc.service
+systemctl status krb5kdc.service
+```
