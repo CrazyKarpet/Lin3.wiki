@@ -1,4 +1,4 @@
-##Sources
+## Sources
 https://www2.microstrategy.com/producthelp/Current/InstallConfig/en-us/Content/installing_kerberos_authentication_service.htm  
 https://www.thegeekdiary.com/how-to-install-and-configure-kerberos-in-centos-rhel-7/  
 
