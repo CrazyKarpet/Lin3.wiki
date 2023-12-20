@@ -1,0 +1,32 @@
+## Config
+
+`sudo apt install libpam-krb5 libpam-ccreds`
+
+/etc/hosts
+```
+192.168.1.165   lin-louc-ks-01 lin-louc-ks-01.lin3.local lin3.local LIN3.LOCAL
+```
+
+/etc/krb5.conf
+```
+[libdefaults]
+ ticket_lifetime = 24h
+ renew_lifetime = 7d
+ forwardable = true
+ rdns = false
+ default_realm = LIN3.LOCAL
+ dns_lookup_realm = true
+ dns_lookup_kdc = true
+ dns_fallback = yes
+
+[realms]
+ LIN3.LOCAL = {
+  kdc = lin-louc-ks-01.lin3.local
+  admin_server = lin-louc-ks-01.lin3.local
+ }
+
+[domain_realm]
+  .lin3.local = LIN3.LOCAL
+  lin3.local = LIN3.LOCAL
+```
+
