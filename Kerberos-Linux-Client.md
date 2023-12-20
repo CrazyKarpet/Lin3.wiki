@@ -1,3 +1,13 @@
+## Sources 
+https://www2.microstrategy.com/producthelp/Current/InstallConfig/en-us/Content/installing_kerberos_authentication_service.htm
+https://www.thegeekdiary.com/how-to-install-and-configure-kerberos-in-centos-rhel-7/
+
+
+https://linuxconfig.org/how-to-install-kerberos-kdc-server-and-client-on-ubuntu-18-04
+https://www.easyredmine.com/documentation-of-easy-redmine/article/how-to-set-up-kerberos-authentication
+
+
+
 ## Config
 
 `sudo apt install libpam-krb5 libpam-ccreds`
