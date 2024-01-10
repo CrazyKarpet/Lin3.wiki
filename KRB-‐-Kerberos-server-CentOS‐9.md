@@ -9,7 +9,7 @@ Realm: lin3.local
 
 ## Install kerberos-kdc
 ```
-yum -y install krb5-server krb5-libs
+yum -y install krb5-server krb5-libs krb5-workstation
 ```
 
 ## Create the new realm
