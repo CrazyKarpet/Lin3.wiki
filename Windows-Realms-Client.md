@@ -26,6 +26,11 @@ http://web.mit.edu/kerberos/dist/kfw/4.0/kfw-4.0.1-amd64.msi
   lin3.local = LIN3.LOCAL
 ```
 
+kadmin.local
+```
+addprinc host/DESKTOP-21BCHQ6.lin3.local
+```
+
 ## User can have a TGT Ticket
 
 ![image](https://github.com/CrazyKarpet/Lin3/assets/36300869/7f2eef29-b58f-4421-b8d4-524dc7dc8fb2)
@@ -56,7 +61,6 @@ type .\krb5cache
   supported_enctypes = aes256-cts-hmac-sha1-96:normal aes128-cts-hmac-sha1-96:normal
  ...
  }
-
 ```
 
 # Client Side Settings
@@ -73,4 +77,9 @@ ksetup /addhosttorealmmap .lin3.local LIN3.LOCAL
 Test from windows powershell
 ```powershell
 runas /USER:louc@LIN3.LOCAL cmd
+```
+
+## Kinit
+```
+C:\ProgramData\MIT\Kerberos5
 ```
