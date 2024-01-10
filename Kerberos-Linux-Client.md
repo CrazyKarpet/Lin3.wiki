@@ -7,7 +7,7 @@ https://www.easyredmine.com/documentation-of-easy-redmine/article/how-to-set-up-
 
 ## Config
 
-`sudo apt install libpam-krb5 libpam-ccreds`
+`sudo apt install libpam-krb5 libpam-ccreds krb5-user`
 
 /etc/hosts
 ```
