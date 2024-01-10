@@ -4,6 +4,22 @@
 
 ![image](https://github.com/CrazyKarpet/Lin3/assets/36300869/7f2eef29-b58f-4421-b8d4-524dc7dc8fb2)
 
+## Get TGT with powershell
+```
+kinit username
+```
+> Klist ne fonctionne pas !
+
+Lister le ticket
+```
+ls C:\temp\
+type .\krb5cache
+```
+
+## Variable d'env
+![image](https://github.com/CrazyKarpet/Lin3/assets/70370923/45f41e73-e917-463a-bde5-b6f0cbc7538d)
+
+
 # Server Side Settings
 
 /etc/krb5.conf 
