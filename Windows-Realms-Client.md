@@ -1,6 +1,7 @@
 # Pre tests
 
 ## Install MIT Kerberos
+http://web.mit.edu/kerberos/dist/kfw/4.0/kfw-4.0.1-amd64.msi
 
 `C:\ProgramData\MIT\Kerberos5\krb5.ini`
 ```
