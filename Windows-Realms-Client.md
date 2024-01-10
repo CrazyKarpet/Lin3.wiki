@@ -1,5 +1,30 @@
 # Pre tests
 
+## Install MIT Kerberos
+
+`C:\ProgramData\MIT\Kerberos5\krb5.ini`
+```
+[libdefaults]
+ ticket_lifetime = 24h
+ renew_lifetime = 7d
+ forwardable = true
+ rdns = false
+ default_realm = LIN3.LOCAL
+ dns_lookup_realm = true
+ dns_lookup_kdc = true
+ dns_fallback = yes
+
+[realms]
+ LIN3.LOCAL = {
+  kdc = lin-louc-ks-01.lin3.local
+  admin_server = lin-louc-ks-01.lin3.local
+ }
+
+[domain_realm]
+  .lin3.local = LIN3.LOCAL
+  lin3.local = LIN3.LOCAL
+```
+
 ## User can have a TGT Ticket
 
 ![image](https://github.com/CrazyKarpet/Lin3/assets/36300869/7f2eef29-b58f-4421-b8d4-524dc7dc8fb2)
