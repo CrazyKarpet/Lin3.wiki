@@ -11,7 +11,7 @@ https://www.easyredmine.com/documentation-of-easy-redmine/article/how-to-set-up-
 
 /etc/hosts
 ```
-192.168.1.165   lin-louc-ks-01 lin-louc-ks-01.lin3.local lin3.local LIN3.LOCAL
+10.0.4.11   lin-centos9-ks-01 lin-centos9-ks-01.lin3.local lin3.local LIN3.LOCAL
 ```
 
 /etc/krb5.conf
@@ -28,8 +28,8 @@ https://www.easyredmine.com/documentation-of-easy-redmine/article/how-to-set-up-
 
 [realms]
  LIN3.LOCAL = {
-  kdc = lin-louc-ks-01.lin3.local
-  admin_server = lin-louc-ks-01.lin3.local
+  kdc = lin-centos9-ks-01.lin3.local
+  admin_server = lin-centos9-ks-01.lin3.local
  }
 
 [domain_realm]
