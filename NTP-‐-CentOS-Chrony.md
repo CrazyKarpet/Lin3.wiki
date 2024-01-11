@@ -32,6 +32,25 @@ MS Name/IP address         Stratum Poll Reach LastRx Last sample
 ```
 
 ```
+[ec2-user@centos9-ks-01 ~]$ chronyc tracking
+Reference ID    : 0A00040A (10.0.4.10)
+Stratum         : 3
+Ref time (UTC)  : Thu Jan 11 10:58:35 2024
+System time     : 0.000081988 seconds fast of NTP time
+Last offset     : +0.000112982 seconds
+RMS offset      : 0.000112982 seconds
+Frequency       : 3.271 ppm slow
+Residual freq   : +1.672 ppm
+Skew            : 0.388 ppm
+Root delay      : 0.002254333 seconds
+Root dispersion : 0.943991840 seconds
+Update interval : 64.8 seconds
+Leap status     : Normal
+
+```
+
+
+```
 systemctl start chronyd
 systemctl enable chronyd
 ```
