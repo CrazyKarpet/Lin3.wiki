@@ -17,8 +17,8 @@ http://web.mit.edu/kerberos/dist/kfw/4.0/kfw-4.0.1-amd64.msi
 
 [realms]
  LIN3.LOCAL = {
-  kdc = lin-louc-ks-01.lin3.local
-  admin_server = lin-louc-ks-01.lin3.local
+  kdc = lin-centos9-ks-01.lin3.local
+  admin_server = lin-centos9-ks-01.lin3.local
  }
 
 [domain_realm]
@@ -76,7 +76,7 @@ ksetup /addhosttorealmmap .lin3.local LIN3.LOCAL
 ```
 Test from windows powershell
 ```powershell
-runas /USER:louc@LIN3.LOCAL cmd
+runas /USER:centos9@LIN3.LOCAL cmd
 ```
 
 ## Kinit
