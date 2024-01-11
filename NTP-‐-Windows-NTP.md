@@ -34,6 +34,7 @@ Check result
 w32tm /query /status /verbose
 w32tm /query /peers
 w32tm /peers
+w32tm /source
 ```
 ```
 C:\Users\Administrateur>w32tm.exe /query /status /verbose
